@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Zaytouna Olive Oil – Pure. Organic. Authentic.</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header id="home">
+        <nav class="navbar">
+            <div class="logo">Zaytouna</div>
+            <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#product">Product</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Pure. Organic. Authentic.</h1>
+                <p>Experience the rich taste of nature with Zaytouna Olive Oil. Our olives are harvested by hand and cold‑pressed to preserve their full flavour and health benefits.</p>
+                <a href="#product" class="btn">Shop Now</a>
+            </div>
+        </section>
+    </header>
+
+    <!-- Product Section -->
+    <section id="product" class="product-section">
+        <h2>Our Olive Oil</h2>
+        <div class="product-card">
+            <div class="product-image">
+                <!-- Remote image from Unsplash; you can replace this URL with your own hosted image -->
+                <!-- Using the same Unsplash image as the hero to ensure a consistent look and reliable loading -->
+                <img src="https://images.unsplash.com/photo-1505577058444-a3dab90d4253?auto=format&fit=crop&w=800&q=80" alt="Extra virgin olive oil bottle">
+            </div>
+            <div class="product-details">
+                <h3>Extra Virgin Olive Oil – 500&nbsp;ml</h3>
+                <p>
+                    Our premium extra virgin olive oil is extracted from hand‑picked olives grown on family‑owned orchards. Cold‑pressing ensures a smooth texture and a fruity, peppery finish. Use it to elevate salads, pastas, marinades or enjoy a drizzle on crusty bread.
+                </p>
+                <ul class="features">
+                    <li>100% organic and non‑GMO</li>
+                    <li>Rich in antioxidants and healthy fats</li>
+                    <li>Harvested and bottled in small batches</li>
+                </ul>
+                <p class="price">$25.00</p>
+                <!-- PayPal Buy Now Button -->
+                <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" class="paypal-form">
+                    <input type="hidden" name="cmd" value="_xclick">
+                    <!-- Replace the email below with your PayPal business email -->
+                    <input type="hidden" name="business" value="you@example.com">
+                    <input type="hidden" name="item_name" value="Zaytouna Extra Virgin Olive Oil 500 ml">
+                    <input type="hidden" name="amount" value="25.00">
+                    <input type="hidden" name="currency_code" value="USD">
+                    <button type="submit" class="btn buy-btn">Buy Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>
+                Zaytouna Olive Oil is a family‑owned business rooted in generations of olive growers. Our trees thrive under Mediterranean sun and are nurtured without the use of harmful pesticides or chemicals. We believe that quality olive oil begins in the grove and ends with careful bottling.
+            </p>
+            <p>
+                We are committed to sustainable farming practices and fair trade. By choosing Zaytouna Olive Oil, you support local farmers and contribute to a healthier planet.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>If you have questions, feedback or wholesale inquiries, please reach out to us. We’d love to hear from you!</p>
+            <div class="contact-details">
+                <p><strong>Email:</strong> <a href="mailto:info@zaytounaoliveoil.com">info@zaytounaoliveoil.com</a></p>
+                <p><strong>Phone:</strong> <a href="tel:+11234567890">+1 123 456 7890</a></p>
+                <p><strong>Address:</strong> 123 Grove Lane, San Diego, CA 92101</p>
+            </div>
+            <!-- Simple Contact Form (sends an email via user’s email client) -->
+            <form class="contact-form" action="mailto:info@zaytounaoliveoil.com" method="post" enctype="text/plain">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="Name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="Email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="Message" rows="5" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> Zaytouna Olive Oil. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
